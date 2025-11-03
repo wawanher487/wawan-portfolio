@@ -1,9 +1,13 @@
-import React from "react";
+import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
+import Lightbox from "react-awesome-lightbox";
+import "react-awesome-lightbox/build/style.css";
 
 export default function Projects() {
   const { t } = useTranslation();
-  const projects = t("projects.items", { returnObjects: true }); // ambil array dari JSON
+  const projects = t("projects.items", { returnObjects: true });
+  const [photoIndex, setPhotoIndex] = useState(0);
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <section id="projects" className="scroll-mt-24">
@@ -19,11 +23,19 @@ export default function Projects() {
           >
             {/* Gambar Project */}
             {p.screenshot && (
-              <img
-                src={p.screenshot}
-                alt={p.name}
-                className="w-full h-48 object-cover"
-              />
+              <div
+                className="overflow-hidden cursor-pointer"
+                onClick={() => {
+                  setPhotoIndex(i);
+                  setIsOpen(true);
+                }}
+              >
+                <img
+                  src={p.screenshot}
+                  alt={p.name}
+                  className="w-full h-56 object-cover transform transition-transform duration-300 hover:scale-105"
+                />
+              </div>
             )}
 
             {/* Konten Deskripsi */}
@@ -90,6 +102,15 @@ export default function Projects() {
           </div>
         ))}
       </div>
+
+      {/* Lightbox (pop-up gambar besar) */}
+      {isOpen && (
+        <Lightbox
+          image={projects[photoIndex].screenshot}
+          title={projects[photoIndex].name}
+          onClose={() => setIsOpen(false)}
+        />
+      )}
     </section>
   );
 }
