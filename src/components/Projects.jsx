@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
-import Lightbox from "react-awesome-lightbox";
-import "react-awesome-lightbox/build/style.css";
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
 
 export default function Projects() {
   const { t } = useTranslation();
@@ -104,13 +104,12 @@ export default function Projects() {
       </div>
 
       {/* Lightbox (pop-up gambar besar) */}
-      {isOpen && (
-        <Lightbox
-          image={projects[photoIndex].screenshot}
-          title={projects[photoIndex].name}
-          onClose={() => setIsOpen(false)}
-        />
-      )}
+      <Lightbox
+        open={isOpen}
+        close={() => setIsOpen(false)}
+        index={photoIndex}
+        slides={projects.map((p) => ({ src: p.screenshot }))}
+      />
     </section>
   );
 }
