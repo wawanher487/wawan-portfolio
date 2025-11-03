@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "about": "Tentang",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "hi": "Halo, saya",
+    "role": "Software Engineering",
+    "cta": "Lihat Proyek"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "p1": "Saya Wawan Hermawan, lulusan S1 Teknik Informatika Institut Teknologi Garut dengan IPK 3.91.",
+    "p2": "Berpengalaman dalam pengembangan web dan backend, serta memiliki ketertarikan pada kecerdasan buatan (AI) dan sistem berbasis data. Saya berkomitmen untuk terus belajar dan membangun solusi teknologi yang efisien dan inovatif."
+  },
+  "projects": {
+    "title": "Proyek",
+    "items": [
+      {
+        "name": "MONJA API",
+        "desc": "Proyek backend untuk aplikasi MONJA, dikembangkan saat magang di PT LSKK. Bertanggung jawab dalam perancangan database dan pengembangan RESTful API sesuai kebutuhan sistem.",
+        "github": "https://github.com/wawanher487/api-monja",
+        "screenshot": "/assets/monja.png"
+      },
+      {
+        "name": "Sistem Absensi Berbasis Face Recognition",
+        "desc": "Sistem absensi berbasis AI Face Recognition yang menampilkan data hasil deteksi wajah secara real-time. Dikembangkan menggunakan React.js, Node.js, dan NestJS.",
+        "frontend": "https://github.com/wawanher487/absensi-apps",
+        "backend": "https://github.com/wawanher487/api-presensi",
+        "demo": "https://absensi-ai.vercel.app",
+        "screenshot": "/assets/absensi.png"
+      },
+      {
+        "name": "E-Commerce App",
+        "desc": "Proyek e-commerce sederhana yang dikembangkan menggunakan React.js untuk frontend dan Node.js (Express) untuk backend. Mendukung autentikasi, manajemen produk, dan tampilan katalog online.",
+        "frontend": "https://github.com/wawanher487/e-commerceApps",
+        "backend": "https://github.com/wawanher487/e-commerce-api",
+        "swagger": "https://e-commerce-api-ykmv.onrender.com/api-docs",
+        "demo": "https://e-commerce-apps-phi.vercel.app",
+        "screenshot": "/assets/ecommerce.png"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontak",
+    "email": "wawanhermawan2402@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/wawan-hermawan-2983962b3",
+    "whatsapp": "081945085681",
+    "cta": "Ayo Berkolaborasi!"
+  }
+}

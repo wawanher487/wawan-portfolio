@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "hi": "Hi, I’m",
+    "role": "Software Engineering",
+    "cta": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I’m Wawan Hermawan, a Computer Science graduate from Institut Teknologi Garut with a GPA of 3.91.",
+    "p2": "I have experience in web and backend development and a strong interest in artificial intelligence and data-driven systems. I’m passionate about continuous learning and creating efficient, innovative technology solutions."
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "name": "MONJA API",
+        "desc": "Backend project for MONJA application developed during internship at PT LSKK. Responsible for designing the database and developing RESTful APIs to support the system.",
+        "github": "https://github.com/wawanher487/api-monja",
+        "screenshot": "/assets/monja.png"
+      },
+      {
+        "name": "AI Attendance System (Face Recognition)",
+        "desc": "AI-powered attendance system using Face Recognition, displaying real-time data via React.js, Node.js, and NestJS.",
+        "frontend": "https://github.com/wawanher487/absensi-apps",
+        "backend": "https://github.com/wawanher487/api-presensi",
+        "demo": "https://absensi-ai.vercel.app",
+        "screenshot": "/assets/absensi.png"
+      },
+      {
+        "name": "E-Commerce App",
+        "desc": "A simple e-commerce application built with React.js for frontend and Node.js (Express) for backend. Features include authentication, product management, and online catalog display.",
+        "frontend": "https://github.com/wawanher487/e-commerceApps",
+        "backend": "https://github.com/wawanher487/e-commerce-api",
+        "swagger": "https://e-commerce-api-ykmv.onrender.com/api-docs",
+        "demo": "https://e-commerce-apps-phi.vercel.app",
+        "screenshot": "/assets/ecommerce.png"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "wawanhermawan2402@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/wawan-hermawan-2983962b3",
+    "whatsapp": "+6281945085681",
+    "cta": "Let’s Collaborate!"
+  }
+}
